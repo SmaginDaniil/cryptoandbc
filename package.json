@@ -1,0 +1,24 @@
+{
+  "name": "blockchain-practicalities-assignment-4",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "deploy:counter": "hardhat ignition deploy ignition/modules/Counter.ts --network sepolia",
+    "deploy:greeter": "hardhat ignition deploy ignition/modules/Greeter.ts --network sepolia",
+    "verify:greeter": "hardhat run scripts/verify-greeter.ts --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.10",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@types/node": "^22.20.7",
+    "hardhat": "^3.24.0",
+    "typescript": "~6.0.3",
+    "viem": "^2.58.10"
+  },
+  "overrides": {
+    "ws": "8.23.0",
+    "zod": "4.6.6"
+  }
+}
