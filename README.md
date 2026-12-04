@@ -45,13 +45,15 @@ Deploy Greeter with the constructor name `Ada`:
 npm run deploy:greeter
 ```
 
-Ignition prints the deployment address and transaction hash. The transaction
-links for submission are:
+### Deployed contracts
 
-- Counter: `https://sepolia.etherscan.io/tx/<COUNTER_DEPLOYMENT_TRANSACTION_HASH>`
-- Greeter: `https://sepolia.etherscan.io/tx/<GREETER_DEPLOYMENT_TRANSACTION_HASH>`
+- Counter address: [`0x00ca76002310161F4719244a37c858C44F994bF1`](https://sepolia.etherscan.io/address/0x00ca76002310161F4719244a37c858C44F994bF1)
+- Counter deployment transaction: [`0x5ddede562a8ebf8e9aac8d3d2ddcafc28ea804e0a5ce9806944c3481545a1715`](https://sepolia.etherscan.io/tx/0x5ddede562a8ebf8e9aac8d3d2ddcafc28ea804e0a5ce9806944c3481545a1715)
+- Greeter address: [`0x5514175635497e258bcAf2E85a98B5F5B1A055Ab`](https://sepolia.etherscan.io/address/0x5514175635497e258bcAf2E85a98B5F5B1A055Ab)
+- Greeter deployment transaction: [`0xcc6b91981946bb8fb39f58a05f6af833ad6acf003ef5239e062983289cea13ae`](https://sepolia.etherscan.io/tx/0xcc6b91981946bb8fb39f58a05f6af833ad6acf003ef5239e062983289cea13ae)
 
-Replace the placeholders with the actual hashes printed by Ignition.
+The Greeter was deployed with the name `Ada`. An on-chain call to `greet()`
+returned `Hello, Ada!`.
 
 ## Verify the Greeter on Sepolia
 
